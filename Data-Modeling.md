@@ -13,7 +13,8 @@
 
 - 유사도 측정 방법: Cosine Similarity
     
-    (사진 Here)
+<img src="https://github.com/ksua0923/dontpergetme/blob/main/readme_photos/ppt/DM2.png" width="600px;">
+
     
     - 벡터와 벡터 간의 유사도를 비교할 때 두 벡터 간의 사잇각을 구해서 얼마나 유사한지 수치로 나타낸 방법
     - 우리 프로젝트의 경우, 향수 노트와 무드 키워드 간의 코사인 유사도를 측정
