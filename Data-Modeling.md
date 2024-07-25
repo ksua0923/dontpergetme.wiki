@@ -7,6 +7,7 @@
 - **Matrix Factorization과 NMF의 주요 차이점**
     
     (사진 Here)
+<img src="./readme_photos/ppt/DM1.png" width="600px;">
 
 ### Cosine Similarity
 
