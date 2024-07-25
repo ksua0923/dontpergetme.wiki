@@ -4,13 +4,13 @@
 
 ### Web Crawling
 
-(사진 Here)
+<img src="https://github.com/user-attachments/assets/fe16cfbf-f5a8-4cf2-80e8-6fa4d701d85e" width="600px;">
 
 resonance라는 사이트에서, 2024 World’s Best Cities 페이지의 Top 100 도시명을 크롤링해왔습니다. Streamlit 사용을 위해 국가명도 따로 크롤링 해왔습니다.
 
 ### Prompting
 
-(사진 Here)
+<img src="https://github.com/user-attachments/assets/36a3de10-1b8c-4541-9682-cf91c0180127" width="600px;">
 
 도시의 Mood를 잘 설명하는 데이터가 없어서, 직접 생성해야겠다는 결론을 내렸습니다. 따라서, ChatGPT-3.5-turbo API를 통해 도시의 Mood를 상세히 설명해 달라는 텍스트 데이터를 만들었습니다.
 
@@ -47,6 +47,6 @@ messages=[
 
 ### Web Crawling
 
-(사진 Here)
+<img src="https://github.com/user-attachments/assets/d5da3554-c8f9-4db6-a6f8-73ed2cc3d36d" width="600px;">
 
 이후, 프래그란티카(Fragrantica)에서 향수를 크롤링해 왔습니다. 해당 사이트는 향수에 대한 백과사전 페이지라고 볼 수도 있는데, 이곳에서 향수명, 향수 회사명, 향수 이미지, 향수가 어울릴만한 성별, Main Accords, Notes들을 크롤링 해왔습니다.
