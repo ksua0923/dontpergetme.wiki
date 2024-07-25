@@ -1,4 +1,4 @@
-(사진 Here)
+<img src="https://github.com/user-attachments/assets/966b61f1-6a48-4465-9f86-ecf165fd229b" width="600px;"> </n>
 
 1. Stopwords
 - 분석에 큰 도움이 되지 않는 너무 일반적인 단어들을 제거함
