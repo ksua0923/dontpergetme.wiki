@@ -5,8 +5,7 @@
     - 데이터가 자연수나 비음수로 구성되어 있을 때 유용
     
 - **Matrix Factorization과 NMF의 주요 차이점**
-    
-    (사진 Here)
+
 <img src="https://github.com/ksua0923/dontpergetme/blob/main/readme_photos/ppt/DM1.png" width="600px;">
 
 
